@@ -4,4 +4,4 @@
 [![rank](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/stfu-onad/dogtext-20261220-1002/rank.svg)](https://make.fun/c/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7)
 [![reward](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/stfu-onad/dogtext-20261220-1002/reward.svg)](https://make.fun/c/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7)
 
-Entry for the [make.fun bounty](https://make.fun/c/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7): `main.py` writes a one-line text from a dog to its owner (124 characters) to `/output/entry.txt`.
+Entry for the [make.fun bounty](https://make.fun/bounty/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7): `main.py` writes a one-line text from a dog to its owner (124 characters) to `/output/entry.txt`.
